@@ -1,7 +1,9 @@
 # Furnace Robot Simulation
 
-Simulation of robots cleaning up coal blocks in a grid-based environment.
-Uses Python and the Mesa framework for agent-based modeling and interactive visualization.
+Simulation of robots cleaning up coal blocks in a grid-based environment, using Python and the Mesa framework for agent-based modeling and interactive visualization.
+
+<img src="docs/screenshot_mesa.png" alt="Project Screenshot" width="600">
+
 
 ## Instructions
 
